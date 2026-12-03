@@ -3,11 +3,11 @@
   <title>Hexo</title>
   
   
-  <link href="https://c200108.github.io/blog/atom.xml" rel="self"/>
+  <link href="https://ru6.top/blog/atom.xml" rel="self"/>
   
-  <link href="https://c200108.github.io/blog/"/>
+  <link href="https://ru6.top/blog/"/>
   <updated>2024-05-18T10:29:56.674Z</updated>
-  <id>https://c200108.github.io/blog/</id>
+  <id>https://ru6.top/blog/</id>
   
   <author>
     <name>John Doe</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>IQA笔记（1）</title>
-    <link href="https://c200108.github.io/blog/2024/05/15/IQA%E7%AC%94%E8%AE%B0%EF%BC%881%EF%BC%89/"/>
-    <id>https://c200108.github.io/blog/2024/05/15/IQA%E7%AC%94%E8%AE%B0%EF%BC%881%EF%BC%89/</id>
+    <link href="https://ru6.top/blog/2024/05/15/IQA%E7%AC%94%E8%AE%B0%EF%BC%881%EF%BC%89/"/>
+    <id>https://ru6.top/blog/2024/05/15/IQA%E7%AC%94%E8%AE%B0%EF%BC%881%EF%BC%89/</id>
     <published>2024-05-15T07:43:43.000Z</published>
     <updated>2024-05-18T10:29:56.674Z</updated>
     
@@ -30,19 +30,19 @@
     
     
     
-    <category term="IQA" scheme="https://c200108.github.io/blog/categories/IQA/"/>
+    <category term="IQA" scheme="https://ru6.top/blog/categories/IQA/"/>
     
     
-    <category term="概念" scheme="https://c200108.github.io/blog/tags/%E6%A6%82%E5%BF%B5/"/>
+    <category term="概念" scheme="https://ru6.top/blog/tags/%E6%A6%82%E5%BF%B5/"/>
     
-    <category term="图像质量" scheme="https://c200108.github.io/blog/tags/%E5%9B%BE%E5%83%8F%E8%B4%A8%E9%87%8F/"/>
+    <category term="图像质量" scheme="https://ru6.top/blog/tags/%E5%9B%BE%E5%83%8F%E8%B4%A8%E9%87%8F/"/>
     
   </entry>
   
   <entry>
     <title>大数据处理与实践(2)——Hase</title>
-    <link href="https://c200108.github.io/blog/2024/04/08/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(2)%E2%80%94%E2%80%94Hase/"/>
-    <id>https://c200108.github.io/blog/2024/04/08/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(2)%E2%80%94%E2%80%94Hase/</id>
+    <link href="https://ru6.top/blog/2024/04/08/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(2)%E2%80%94%E2%80%94Hase/"/>
+    <id>https://ru6.top/blog/2024/04/08/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(2)%E2%80%94%E2%80%94Hase/</id>
     <published>2024-04-08T13:41:12.000Z</published>
     <updated>2024-04-09T15:42:17.761Z</updated>
     
@@ -57,19 +57,19 @@
     
     
     
-    <category term="大数据" scheme="https://c200108.github.io/blog/categories/%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
+    <category term="大数据" scheme="https://ru6.top/blog/categories/%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
     
     
-    <category term="Hadoop" scheme="https://c200108.github.io/blog/tags/Hadoop/"/>
+    <category term="Hadoop" scheme="https://ru6.top/blog/tags/Hadoop/"/>
     
-    <category term="linux" scheme="https://c200108.github.io/blog/tags/linux/"/>
+    <category term="linux" scheme="https://ru6.top/blog/tags/linux/"/>
     
   </entry>
   
   <entry>
     <title>数据结构与算法学习——数据结构</title>
-    <link href="https://c200108.github.io/blog/2024/03/24/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
-    <id>https://c200108.github.io/blog/2024/03/24/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/</id>
+    <link href="https://ru6.top/blog/2024/03/24/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
+    <id>https://ru6.top/blog/2024/03/24/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E2%80%94%E2%80%94%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/</id>
     <published>2024-03-24T10:10:35.000Z</published>
     <updated>2024-03-24T15:26:33.468Z</updated>
     
@@ -85,19 +85,19 @@
     
     
     
-    <category term="未分类" scheme="https://c200108.github.io/blog/categories/%E6%9C%AA%E5%88%86%E7%B1%BB/"/>
+    <category term="未分类" scheme="https://ru6.top/blog/categories/%E6%9C%AA%E5%88%86%E7%B1%BB/"/>
     
     
-    <category term="标签1" scheme="https://c200108.github.io/blog/tags/%E6%A0%87%E7%AD%BE1/"/>
+    <category term="标签1" scheme="https://ru6.top/blog/tags/%E6%A0%87%E7%AD%BE1/"/>
     
-    <category term="标签2" scheme="https://c200108.github.io/blog/tags/%E6%A0%87%E7%AD%BE2/"/>
+    <category term="标签2" scheme="https://ru6.top/blog/tags/%E6%A0%87%E7%AD%BE2/"/>
     
   </entry>
   
   <entry>
     <title>如何做好论文问卷分析</title>
-    <link href="https://c200108.github.io/blog/2024/03/19/%E5%A6%82%E4%BD%95%E5%81%9A%E5%A5%BD%E8%AE%BA%E6%96%87%E9%97%AE%E5%8D%B7%E5%88%86%E6%9E%90/"/>
-    <id>https://c200108.github.io/blog/2024/03/19/%E5%A6%82%E4%BD%95%E5%81%9A%E5%A5%BD%E8%AE%BA%E6%96%87%E9%97%AE%E5%8D%B7%E5%88%86%E6%9E%90/</id>
+    <link href="https://ru6.top/blog/2024/03/19/%E5%A6%82%E4%BD%95%E5%81%9A%E5%A5%BD%E8%AE%BA%E6%96%87%E9%97%AE%E5%8D%B7%E5%88%86%E6%9E%90/"/>
+    <id>https://ru6.top/blog/2024/03/19/%E5%A6%82%E4%BD%95%E5%81%9A%E5%A5%BD%E8%AE%BA%E6%96%87%E9%97%AE%E5%8D%B7%E5%88%86%E6%9E%90/</id>
     <published>2024-03-19T13:50:12.000Z</published>
     <updated>2024-03-25T02:20:58.560Z</updated>
     
@@ -111,21 +111,21 @@
     
     
     
-    <category term="数据挖掘" scheme="https://c200108.github.io/blog/categories/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/"/>
+    <category term="数据挖掘" scheme="https://ru6.top/blog/categories/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/"/>
     
     
-    <category term="SPSS" scheme="https://c200108.github.io/blog/tags/SPSS/"/>
+    <category term="SPSS" scheme="https://ru6.top/blog/tags/SPSS/"/>
     
-    <category term="调查问卷" scheme="https://c200108.github.io/blog/tags/%E8%B0%83%E6%9F%A5%E9%97%AE%E5%8D%B7/"/>
+    <category term="调查问卷" scheme="https://ru6.top/blog/tags/%E8%B0%83%E6%9F%A5%E9%97%AE%E5%8D%B7/"/>
     
-    <category term="论文写作" scheme="https://c200108.github.io/blog/tags/%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C/"/>
+    <category term="论文写作" scheme="https://ru6.top/blog/tags/%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C/"/>
     
   </entry>
   
   <entry>
     <title>大数据处理与实践(1)——Hadoop</title>
-    <link href="https://c200108.github.io/blog/2024/03/07/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(1)%E2%80%94%E2%80%94Hadoop/"/>
-    <id>https://c200108.github.io/blog/2024/03/07/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(1)%E2%80%94%E2%80%94Hadoop/</id>
+    <link href="https://ru6.top/blog/2024/03/07/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(1)%E2%80%94%E2%80%94Hadoop/"/>
+    <id>https://ru6.top/blog/2024/03/07/%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5(1)%E2%80%94%E2%80%94Hadoop/</id>
     <published>2024-03-07T13:19:01.000Z</published>
     <updated>2024-04-09T13:45:50.527Z</updated>
     
@@ -139,19 +139,19 @@
     
     
     
-    <category term="大数据" scheme="https://c200108.github.io/blog/categories/%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
+    <category term="大数据" scheme="https://ru6.top/blog/categories/%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
     
     
-    <category term="Hadoop" scheme="https://c200108.github.io/blog/tags/Hadoop/"/>
+    <category term="Hadoop" scheme="https://ru6.top/blog/tags/Hadoop/"/>
     
-    <category term="linux" scheme="https://c200108.github.io/blog/tags/linux/"/>
+    <category term="linux" scheme="https://ru6.top/blog/tags/linux/"/>
     
   </entry>
   
   <entry>
     <title>蓝桥杯学习记录（4）——基础算法</title>
-    <link href="https://c200108.github.io/blog/2024/03/03/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%884%EF%BC%89%E2%80%94%E2%80%94%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95/"/>
-    <id>https://c200108.github.io/blog/2024/03/03/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%884%EF%BC%89%E2%80%94%E2%80%94%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95/</id>
+    <link href="https://ru6.top/blog/2024/03/03/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%884%EF%BC%89%E2%80%94%E2%80%94%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95/"/>
+    <id>https://ru6.top/blog/2024/03/03/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%884%EF%BC%89%E2%80%94%E2%80%94%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95/</id>
     <published>2024-03-03T02:39:35.000Z</published>
     <updated>2024-03-24T05:04:21.960Z</updated>
     
@@ -166,23 +166,23 @@
     
     
     
-    <category term="竞赛" scheme="https://c200108.github.io/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
+    <category term="竞赛" scheme="https://ru6.top/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
     
     
-    <category term="笔记" scheme="https://c200108.github.io/blog/tags/%E7%AC%94%E8%AE%B0/"/>
+    <category term="笔记" scheme="https://ru6.top/blog/tags/%E7%AC%94%E8%AE%B0/"/>
     
-    <category term="蓝桥杯" scheme="https://c200108.github.io/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
+    <category term="蓝桥杯" scheme="https://ru6.top/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
     
   </entry>
   
   <entry>
     <title>Hugo项目部署GithubPages</title>
-    <link href="https://c200108.github.io/blog/2024/02/21/Hugo%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2GithubPages/"/>
-    <id>https://c200108.github.io/blog/2024/02/21/Hugo%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2GithubPages/</id>
+    <link href="https://ru6.top/blog/2024/02/21/Hugo%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2GithubPages/"/>
+    <id>https://ru6.top/blog/2024/02/21/Hugo%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2GithubPages/</id>
     <published>2024-02-21T04:53:02.000Z</published>
     <updated>2024-03-03T13:23:38.550Z</updated>
     
-    <content type="html"><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>最近换了个域名，寻思想把博客重构下，就想到把主域名做网页导航站，博客域名设为主域名的下级目录。</p><p>项目部署还是优先考虑的GithubPages，因为服务器时刻都有开销，负担不了。</p><p>因此根据部署Hexo博客的经验，选个静态页面的导航站。其中看到了一个比较不错的项目——<a class="link" href="https://github.com/WebStackPage/WebStackPage.github.io">WebStackPage <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p><p>这个项目是一个网址导航网站，前端基于Bootstrap前端框架开发，有多个版本可以构建网站。其中以Hugo框架搭建的WebStack功能、UI较丰富，说明文档比较详细。Hugo版项目地址<a class="link" href="https://github.com/shenweiyan/WebStack-Hugo">https://github.com/shenweiyan/WebStack-Hugo <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p><h2 id="本地搭建"><a href="#本地搭建" class="headerlink" title="本地搭建"></a>本地搭建</h2><h3 id="下载Hugo"><a href="#下载Hugo" class="headerlink" title="下载Hugo"></a>下载Hugo</h3><p>Hugo下载地址<a class="link" href="https://github.com/gohugoio/hugo/releases">https://github.com/gohugoio/hugo/releases <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>，尽量选比较新的版本，Windows用户选择以下：<img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/1a55d07d90586bd0b595008211880afb.png" alt="image-20240222182359982"></p><h4 id="解压"><a href="#解压" class="headerlink" title="解压"></a><strong>解压</strong></h4><p>新建一个文件夹，如<code>F:\WebStack</code>，解压到该目录下。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/80069e25d4d7278479e1dfccb1f59e59.png" alt="image-20240222182556175"></p><h4 id="检查Hugo是否安装成功"><a href="#检查Hugo是否安装成功" class="headerlink" title="检查Hugo是否安装成功"></a><strong>检查Hugo是否安装成功</strong></h4><p>打开命令行，输入<code>cd F:\WebStack</code>，跳转到Hugo目录下。</p><p>在命令行输入<code>hugo.exe version</code>，运行出现以下内容，则代表安装成功。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/fe7027b93abfed6f7688af8e263839be.png" alt="image-20240222182909056"></p><h3 id="下载WebStack-Hugo"><a href="#下载WebStack-Hugo" class="headerlink" title="下载WebStack-Hugo"></a>下载WebStack-Hugo</h3><p>浏览器打开 <a class="link" href="https://github.com/shenweiyan/WebStack-Hugo">https://github.com/shenweiyan/WebStack-Hugo <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>，点击 Code 下的<strong>Download ZIP</strong>，把 WebStack-hugo-main.zip 下载到刚才 hugo 解压缩的目录（<code>F:\WebStack</code>）。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/dbac7cb637b8fbffe388abb8db0a6355.png"></p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/90d3bba9651331165c4c6256201fe97f.png" alt="image-20240222183201716"></p><h4 id="解压、重命名"><a href="#解压、重命名" class="headerlink" title="解压、重命名"></a><strong>解压、重命名</strong></h4><p>把 <strong>WebStack-Hugo-main.zip</strong> 解压到当前目录。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/6841d45e4df654947ada03cf512ebdde.png" alt="image-20240222183346942"></p><h4 id="安装主题"><a href="#安装主题" class="headerlink" title="安装主题"></a>安装主题</h4><p>首先，进入 <code>F:\WebStack</code> 目录；</p><p>然后，创建一个 <strong>themes</strong> 的文件夹；</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/df728bdc93981b2bb99f117eadac069f.png" alt="image-20240222183428547"></p><p>接着，把解压后的 WebStack-Hugo 整个文件夹移动到 themes 中。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/5128958df0bd79b1c44e7a2608706a66.png" alt="image-20240222183459532"></p><p>将 <code>F:\WebStack\themes\WebStack-Hugo\exampleSite</code> 目录下的所有文件复制到 hugo 站点根目录（即 <code>F:\WebStack</code>）。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/b271a98f26e548b83a526a8767b1d4de.png" alt="image-20240222183616341"></p><h3 id="本地启动"><a href="#本地启动" class="headerlink" title="本地启动"></a>本地启动</h3><p>在<code>F:\WebStack</code>目录下打开命令行，输入命令<code>hugo server</code>，启动本地Web服务器，运行Hugo站点。Hugo框架会构建站点内容到内存中并在检测到文件更改后重新渲染，方便我们在开发环境实时预览对站点所做的更改。</p><p><em><strong>这点上要比Hexo要好，Hugo修改博客或网站内容后，本地浏览的站点会快速自动渲染一遍，不需要频繁关闭启动站点。</strong></em></p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/b251b5788e27c90fcb218f47515ee25c.png" alt="image-20240222184507945" style="zoom:80%;"><p>最后，在浏览器中打开 <a href="http://127.0.0.1:1313/"><strong>http://127.0.0.1:1313/</strong></a>，即可看到生成的站点。</p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/6320a720251eca770f5dc6ab2a2019a5.png" alt="image-20240222184631165" style="zoom: 80%;"><blockquote><p><strong>如果在Linux下安装</strong>：</p><p>安装完本 WebStack-Hugo 主题后，将 exampleSite 目录下的文件复制到 hugo 站点根目录，根据需要把 config.toml 的一些信息改成自己的，导航的网址信息可通过 data 目录下 webstack.yml 修改。</p><p>具体执行步骤如下：</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">mkdir /home/shenweiyan/mysite </span><br><span class="line">cd /home/shenweiyan/mysite</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">安装 WebStack-Hugo 主题</span></span><br><span class="line">git clone https://github.com/shenweiyan/WebStack-Hugo.git themes/WebStack-Hugo</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">将 exampleSite 目录下的文件复制到 hugo 站点根目录</span></span><br><span class="line">cd /home/shenweiyan/mysite</span><br><span class="line">cp -r themes/WebStack-Hugo/exampleSite/* ./</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">启动 hugo 站点</span></span><br><span class="line">hugo server </span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">如果你知道你的公网 ip, 如下面的 132.76.230.31, 可以使用下面的方式执行 hugo server</span></span><br><span class="line">hugo server --baseUrl=132.76.230.31 --bind=0.0.0.0 </span><br></pre></td></tr></table></figure></div><p>也可以参考 <a class="link" href="https://github.com/jetsung">@jetsung <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a> 在 <a class="link" href="https://github.com/shenweiyan/WebStack-Hugo/pull/15">pull 15 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a> 所用的方法安装部署：</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">创建项目</span></span><br><span class="line">mkdir navsites</span><br><span class="line">cd $_</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">初始化项目</span></span><br><span class="line">git init</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">将 WebStack-Hugo 源下载到 themes/WebStack-Hugo 文件夹</span></span><br><span class="line">git submodule add https://github.com/shenweiyan/WebStack-Hugo.git themes/WebStack-Hugo</span><br><span class="line">cp -r themes/WebStack-Hugo/exampleSite/* ./</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">安装 hugo</span></span><br><span class="line">go install github.com/gohugoio/hugo@latest</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">本地测试</span></span><br><span class="line">hugo server</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">生成 docs 文件夹，将并静态内容生成至此处</span></span><br><span class="line">hugo -D</span><br></pre></td></tr></table></figure></div></blockquote><h2 id="上传部署"><a href="#上传部署" class="headerlink" title="上传部署"></a>上传部署</h2><h3 id="项目配置"><a href="#项目配置" class="headerlink" title="项目配置"></a>项目配置</h3><p>在安装WebStack-Hugo项目后，需要按照自己的需要对项目配置文件做些修改。</p><ul><li><p><code>config.toml</code>的baseURl改成自己站点的网址，如<code>baseURL = "https://c200108.github.io"</code>，其余选项按照他的格式来。</p></li><li><p><code>data\webstack.yaml</code>是收藏网址目录，如果想增加或删减网站，更改这个文件</p></li><li><p><code>data\header.yaml</code>是表头的设置文件</p></li><li><p><code>data\friendlinks.yaml</code>是网页下面友情链接的设置文件</p></li></ul><h3 id="GithubPages那点事"><a href="#GithubPages那点事" class="headerlink" title="GithubPages那点事"></a>GithubPages那点事</h3><p>GithubPages的个人网站一般为：<code>username.github.io</code>，可是如果一个人有好几个网站需要部署到Github怎么办，域名又该是什么。这一点GithubPages给出了解释。</p><p>每个人或者组织<strong>只能设置一个个人站点</strong>，站点域名便是<code>username.github.io</code>，但是可以<strong>创建无限个项目站点</strong>，项目站点的域名形式为：<code>username.github.io/项目名</code>，如果你想<strong>创建第二个GithubPages网站可以选择创建项目站点</strong>。</p><p>因此我选择将我原来的博客网站设为项目站点<a href="https://c200108.github.io/blog">https://c200108.github.io/blog</a>，现在新建的导航站设为个人站点<a href="https://c200108.github.io/">https://c200108.github.io</a>。</p><p><strong>具体创建过程</strong>：</p><p>1、新建存储库，填个项目名，勾选<code>add a readme file</code>，因为GithubPages设置要求新的存储库中必须有文件，不能为空库。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/83801a36c6e38951108a78b56b630e04.png" alt="image-20240222205201642"></p><p>2、转到新建存储库的<code>Settings——Pages</code>，进行GithubPages的设置，最后保存。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/9467235d3715761f74e097cf7461e915.png" alt="image-20240222205501628"></p><p>3、保存后，Github会自动部署站点，网站<code>c200108.github.io/display</code>会自动上线</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/6d805e4adfc46469f54c197f088cd374.png" alt="image-20240222210506535"></p><p>4、这时候在display库中新建一个index.html，并把原来的README.md文件删除。演示一下站点是否正常运行。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/dfe9742e51e50bcf7196d9c015a9637e.png" alt="image-20240222210721131"></p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/951a295aec54f2d1c9c360f0dfd1315a.png" alt="image-20240222210911424"></p><p>5、浏览器正常访问！</p><h3 id="Hugo项目部署"><a href="#Hugo项目部署" class="headerlink" title="Hugo项目部署"></a>Hugo项目部署</h3><p>本地创建配置完Hugo项目后，在<code>F:\WebStack</code>目录的命令行输入<code>hugo -D</code>或<code>hugo</code>来生成名为public的hugo静态页面。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/41e8099fe26d7dbc3d8db6e3645d1957.png" alt="image-20240222211409381"></p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/140dab7ca2059fb9db833b801ccea68f.png" alt="image-20240222211436017"></p><p>生成的这个public文件夹就是要上传到Github的。</p><p>这时需要进入public文件夹，在<code>F:\WebStack\public</code>目录下使用命令行</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">git init    ##初始化仓库</span><br><span class="line">git remote add origin https://github.com/c200108/display.git    ##链接远程仓库，这个填你自己的仓库地址</span><br><span class="line">git add .</span><br><span class="line">git commit -m "first commit"</span><br><span class="line">git push -u origin main</span><br></pre></td></tr></table></figure></div><p>在此之后更新文章，使用hugo生成新的静态页面，并使用git push进行同步</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">git add .</span><br><span class="line">git status</span><br><span class="line">git commit -m "add blog post"</span><br><span class="line">git push</span><br></pre></td></tr></table></figure></div><h3 id="git问题"><a href="#git问题" class="headerlink" title="git问题"></a>git问题</h3><p>在我部署Github时，使用git遇到了一些问题，现汇总一下：</p><h4 id="1、错误error-src-refspec-master-does-not-match-any-error-failed-to-push-some-refs-to"><a href="#1、错误error-src-refspec-master-does-not-match-any-error-failed-to-push-some-refs-to" class="headerlink" title="1、错误error: src refspec master does not match any. error: failed to push some refs to"></a><strong>1、错误error: src refspec master does not match any. error: failed to push some refs to</strong></h4><p>在一些老教程上，在最后一步push时，会用<code>git push -u origin master</code>，这就会出现上面错误，错误原因是github更新了，现在github的默认分支为main，<strong>master应该换成main</strong></p><h4 id="2、-rejected-master-＞-main-fetch-first-error-failed-to-push-some-refs-to-‘github-…‘"><a href="#2、-rejected-master-＞-main-fetch-first-error-failed-to-push-some-refs-to-‘github-…‘" class="headerlink" title="2、[rejected] master -＞ main (fetch first)error: failed to push some refs to ‘github …‘"></a><strong>2、[rejected] master -＞ main (fetch first)error: failed to push some refs to ‘github …‘</strong></h4><p>在将已有项目提交到线上远程仓库时，报错该错误。该错误会出现在<code>git push -u origin main</code>之后。</p><p>报错的原因是每个仓库都有一个分支，也可以理解为大仓库里的小仓库，我们只是跟线上远程仓库有了关联，但没有跟线上远程仓库的某个分支关联，所以我们没法提交。</p><p>解决方法：首先，在终端输入<code>git pull --rebase origin main</code>，即可跟刚创建的线上远程仓库的默认分支main关联<br>这时再执行一下 <code>git push -u origin main</code>，即可将我们的项目文件上传到关联的线上远程文件中</p><h4 id="3、git-rebase时出现冲突问题"><a href="#3、git-rebase时出现冲突问题" class="headerlink" title="3、git rebase时出现冲突问题"></a><strong>3、git rebase时出现冲突问题</strong></h4><p>如果按上面2中做了，但是出现了以下等等错误</p><blockquote><p>git rebase -i master<br>Auto-merging APP-META/docker-config/Dockerfile_testing<br>CONFLICT (content): Merge conflict in APP-META/docker-config/Dockerfile_testing<br>Auto-merging APP-META/docker-config/Dockerfile_staging<br>CONFLICT (content): Merge conflict in APP-META/docker-config/Dockerfile_staging<br>Auto-merging APP-META/docker-config/Dockerfile_production</p></blockquote><p>说明本地仓库与线上远程仓库存在差异，git rebase起冲突，主要是针对某几个文件的冲突，可以如下操作：</p><p>1.先 git rebase –abort</p><p>2.先 git status 查看一下状态，对有有冲突的文件，先修改一下，修改完之后，</p><p>3.git rebase –continue</p><p>4.git push -f origin main</p><p>如果上述办法实在不行，可以将远程库克隆到本地，在本地将远程库中文件删除，再将本地需要上传的新项目直接push线上远程仓库。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>最近换了个域名，寻思想把博客重构下，就想到把主域名做网页导航站，博客域名设为主域名的下级目录。</p><p>项目部署还是优先考虑的GithubPages，因为服务器时刻都有开销，负担不了。</p><p>因此根据部署Hexo博客的经验，选个静态页面的导航站。其中看到了一个比较不错的项目——<a class="link" href="https://github.com/WebStackPage/WebStackPage.github.io">WebStackPage <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p><p>这个项目是一个网址导航网站，前端基于Bootstrap前端框架开发，有多个版本可以构建网站。其中以Hugo框架搭建的WebStack功能、UI较丰富，说明文档比较详细。Hugo版项目地址<a class="link" href="https://github.com/shenweiyan/WebStack-Hugo">https://github.com/shenweiyan/WebStack-Hugo <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a></p><h2 id="本地搭建"><a href="#本地搭建" class="headerlink" title="本地搭建"></a>本地搭建</h2><h3 id="下载Hugo"><a href="#下载Hugo" class="headerlink" title="下载Hugo"></a>下载Hugo</h3><p>Hugo下载地址<a class="link" href="https://github.com/gohugoio/hugo/releases">https://github.com/gohugoio/hugo/releases <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>，尽量选比较新的版本，Windows用户选择以下：<img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/1a55d07d90586bd0b595008211880afb.png" alt="image-20240222182359982"></p><h4 id="解压"><a href="#解压" class="headerlink" title="解压"></a><strong>解压</strong></h4><p>新建一个文件夹，如<code>F:\WebStack</code>，解压到该目录下。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/80069e25d4d7278479e1dfccb1f59e59.png" alt="image-20240222182556175"></p><h4 id="检查Hugo是否安装成功"><a href="#检查Hugo是否安装成功" class="headerlink" title="检查Hugo是否安装成功"></a><strong>检查Hugo是否安装成功</strong></h4><p>打开命令行，输入<code>cd F:\WebStack</code>，跳转到Hugo目录下。</p><p>在命令行输入<code>hugo.exe version</code>，运行出现以下内容，则代表安装成功。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/fe7027b93abfed6f7688af8e263839be.png" alt="image-20240222182909056"></p><h3 id="下载WebStack-Hugo"><a href="#下载WebStack-Hugo" class="headerlink" title="下载WebStack-Hugo"></a>下载WebStack-Hugo</h3><p>浏览器打开 <a class="link" href="https://github.com/shenweiyan/WebStack-Hugo">https://github.com/shenweiyan/WebStack-Hugo <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>，点击 Code 下的<strong>Download ZIP</strong>，把 WebStack-hugo-main.zip 下载到刚才 hugo 解压缩的目录（<code>F:\WebStack</code>）。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/dbac7cb637b8fbffe388abb8db0a6355.png"></p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/90d3bba9651331165c4c6256201fe97f.png" alt="image-20240222183201716"></p><h4 id="解压、重命名"><a href="#解压、重命名" class="headerlink" title="解压、重命名"></a><strong>解压、重命名</strong></h4><p>把 <strong>WebStack-Hugo-main.zip</strong> 解压到当前目录。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/6841d45e4df654947ada03cf512ebdde.png" alt="image-20240222183346942"></p><h4 id="安装主题"><a href="#安装主题" class="headerlink" title="安装主题"></a>安装主题</h4><p>首先，进入 <code>F:\WebStack</code> 目录；</p><p>然后，创建一个 <strong>themes</strong> 的文件夹；</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/df728bdc93981b2bb99f117eadac069f.png" alt="image-20240222183428547"></p><p>接着，把解压后的 WebStack-Hugo 整个文件夹移动到 themes 中。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/5128958df0bd79b1c44e7a2608706a66.png" alt="image-20240222183459532"></p><p>将 <code>F:\WebStack\themes\WebStack-Hugo\exampleSite</code> 目录下的所有文件复制到 hugo 站点根目录（即 <code>F:\WebStack</code>）。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/b271a98f26e548b83a526a8767b1d4de.png" alt="image-20240222183616341"></p><h3 id="本地启动"><a href="#本地启动" class="headerlink" title="本地启动"></a>本地启动</h3><p>在<code>F:\WebStack</code>目录下打开命令行，输入命令<code>hugo server</code>，启动本地Web服务器，运行Hugo站点。Hugo框架会构建站点内容到内存中并在检测到文件更改后重新渲染，方便我们在开发环境实时预览对站点所做的更改。</p><p><em><strong>这点上要比Hexo要好，Hugo修改博客或网站内容后，本地浏览的站点会快速自动渲染一遍，不需要频繁关闭启动站点。</strong></em></p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/b251b5788e27c90fcb218f47515ee25c.png" alt="image-20240222184507945" style="zoom:80%;"><p>最后，在浏览器中打开 <a href="http://127.0.0.1:1313/"><strong>http://127.0.0.1:1313/</strong></a>，即可看到生成的站点。</p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/6320a720251eca770f5dc6ab2a2019a5.png" alt="image-20240222184631165" style="zoom: 80%;"><blockquote><p><strong>如果在Linux下安装</strong>：</p><p>安装完本 WebStack-Hugo 主题后，将 exampleSite 目录下的文件复制到 hugo 站点根目录，根据需要把 config.toml 的一些信息改成自己的，导航的网址信息可通过 data 目录下 webstack.yml 修改。</p><p>具体执行步骤如下：</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">mkdir /home/shenweiyan/mysite </span><br><span class="line">cd /home/shenweiyan/mysite</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">安装 WebStack-Hugo 主题</span></span><br><span class="line">git clone https://github.com/shenweiyan/WebStack-Hugo.git themes/WebStack-Hugo</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">将 exampleSite 目录下的文件复制到 hugo 站点根目录</span></span><br><span class="line">cd /home/shenweiyan/mysite</span><br><span class="line">cp -r themes/WebStack-Hugo/exampleSite/* ./</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">启动 hugo 站点</span></span><br><span class="line">hugo server </span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">如果你知道你的公网 ip, 如下面的 132.76.230.31, 可以使用下面的方式执行 hugo server</span></span><br><span class="line">hugo server --baseUrl=132.76.230.31 --bind=0.0.0.0 </span><br></pre></td></tr></table></figure></div><p>也可以参考 <a class="link" href="https://github.com/jetsung">@jetsung <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a> 在 <a class="link" href="https://github.com/shenweiyan/WebStack-Hugo/pull/15">pull 15 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a> 所用的方法安装部署：</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">创建项目</span></span><br><span class="line">mkdir navsites</span><br><span class="line">cd $_</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">初始化项目</span></span><br><span class="line">git init</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">将 WebStack-Hugo 源下载到 themes/WebStack-Hugo 文件夹</span></span><br><span class="line">git submodule add https://github.com/shenweiyan/WebStack-Hugo.git themes/WebStack-Hugo</span><br><span class="line">cp -r themes/WebStack-Hugo/exampleSite/* ./</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">安装 hugo</span></span><br><span class="line">go install github.com/gohugoio/hugo@latest</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">本地测试</span></span><br><span class="line">hugo server</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">生成 docs 文件夹，将并静态内容生成至此处</span></span><br><span class="line">hugo -D</span><br></pre></td></tr></table></figure></div></blockquote><h2 id="上传部署"><a href="#上传部署" class="headerlink" title="上传部署"></a>上传部署</h2><h3 id="项目配置"><a href="#项目配置" class="headerlink" title="项目配置"></a>项目配置</h3><p>在安装WebStack-Hugo项目后，需要按照自己的需要对项目配置文件做些修改。</p><ul><li><p><code>config.toml</code>的baseURl改成自己站点的网址，如<code>baseURL = "https://c200108.github.io"</code>，其余选项按照他的格式来。</p></li><li><p><code>data\webstack.yaml</code>是收藏网址目录，如果想增加或删减网站，更改这个文件</p></li><li><p><code>data\header.yaml</code>是表头的设置文件</p></li><li><p><code>data\friendlinks.yaml</code>是网页下面友情链接的设置文件</p></li></ul><h3 id="GithubPages那点事"><a href="#GithubPages那点事" class="headerlink" title="GithubPages那点事"></a>GithubPages那点事</h3><p>GithubPages的个人网站一般为：<code>username.github.io</code>，可是如果一个人有好几个网站需要部署到Github怎么办，域名又该是什么。这一点GithubPages给出了解释。</p><p>每个人或者组织<strong>只能设置一个个人站点</strong>，站点域名便是<code>username.github.io</code>，但是可以<strong>创建无限个项目站点</strong>，项目站点的域名形式为：<code>username.github.io/项目名</code>，如果你想<strong>创建第二个GithubPages网站可以选择创建项目站点</strong>。</p><p>因此我选择将我原来的博客网站设为项目站点<a class="link" href="https://c200108.github.io/blog">https://c200108.github.io/blog <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>，现在新建的导航站设为个人站点<a class="link" href="https://c200108.github.io/">https://c200108.github.io <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>。</p><p><strong>具体创建过程</strong>：</p><p>1、新建存储库，填个项目名，勾选<code>add a readme file</code>，因为GithubPages设置要求新的存储库中必须有文件，不能为空库。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/83801a36c6e38951108a78b56b630e04.png" alt="image-20240222205201642"></p><p>2、转到新建存储库的<code>Settings——Pages</code>，进行GithubPages的设置，最后保存。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/9467235d3715761f74e097cf7461e915.png" alt="image-20240222205501628"></p><p>3、保存后，Github会自动部署站点，网站<code>c200108.github.io/display</code>会自动上线</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/6d805e4adfc46469f54c197f088cd374.png" alt="image-20240222210506535"></p><p>4、这时候在display库中新建一个index.html，并把原来的README.md文件删除。演示一下站点是否正常运行。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/dfe9742e51e50bcf7196d9c015a9637e.png" alt="image-20240222210721131"></p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/951a295aec54f2d1c9c360f0dfd1315a.png" alt="image-20240222210911424"></p><p>5、浏览器正常访问！</p><h3 id="Hugo项目部署"><a href="#Hugo项目部署" class="headerlink" title="Hugo项目部署"></a>Hugo项目部署</h3><p>本地创建配置完Hugo项目后，在<code>F:\WebStack</code>目录的命令行输入<code>hugo -D</code>或<code>hugo</code>来生成名为public的hugo静态页面。</p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/41e8099fe26d7dbc3d8db6e3645d1957.png" alt="image-20240222211409381"></p><p><img lazyload="" src="/images/loading.svg" data-src="https://dogecloud-storage.blog.ru6.top/2024/02/22/140dab7ca2059fb9db833b801ccea68f.png" alt="image-20240222211436017"></p><p>生成的这个public文件夹就是要上传到Github的。</p><p>这时需要进入public文件夹，在<code>F:\WebStack\public</code>目录下使用命令行</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">git init    ##初始化仓库</span><br><span class="line">git remote add origin https://github.com/c200108/display.git    ##链接远程仓库，这个填你自己的仓库地址</span><br><span class="line">git add .</span><br><span class="line">git commit -m "first commit"</span><br><span class="line">git push -u origin main</span><br></pre></td></tr></table></figure></div><p>在此之后更新文章，使用hugo生成新的静态页面，并使用git push进行同步</p><div class="highlight-container" data-rel="Shell"><figure class="iseeu highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">git add .</span><br><span class="line">git status</span><br><span class="line">git commit -m "add blog post"</span><br><span class="line">git push</span><br></pre></td></tr></table></figure></div><h3 id="git问题"><a href="#git问题" class="headerlink" title="git问题"></a>git问题</h3><p>在我部署Github时，使用git遇到了一些问题，现汇总一下：</p><h4 id="1、错误error-src-refspec-master-does-not-match-any-error-failed-to-push-some-refs-to"><a href="#1、错误error-src-refspec-master-does-not-match-any-error-failed-to-push-some-refs-to" class="headerlink" title="1、错误error: src refspec master does not match any. error: failed to push some refs to"></a><strong>1、错误error: src refspec master does not match any. error: failed to push some refs to</strong></h4><p>在一些老教程上，在最后一步push时，会用<code>git push -u origin master</code>，这就会出现上面错误，错误原因是github更新了，现在github的默认分支为main，<strong>master应该换成main</strong></p><h4 id="2、-rejected-master-＞-main-fetch-first-error-failed-to-push-some-refs-to-‘github-…‘"><a href="#2、-rejected-master-＞-main-fetch-first-error-failed-to-push-some-refs-to-‘github-…‘" class="headerlink" title="2、[rejected] master -＞ main (fetch first)error: failed to push some refs to ‘github …‘"></a><strong>2、[rejected] master -＞ main (fetch first)error: failed to push some refs to ‘github …‘</strong></h4><p>在将已有项目提交到线上远程仓库时，报错该错误。该错误会出现在<code>git push -u origin main</code>之后。</p><p>报错的原因是每个仓库都有一个分支，也可以理解为大仓库里的小仓库，我们只是跟线上远程仓库有了关联，但没有跟线上远程仓库的某个分支关联，所以我们没法提交。</p><p>解决方法：首先，在终端输入<code>git pull --rebase origin main</code>，即可跟刚创建的线上远程仓库的默认分支main关联<br>这时再执行一下 <code>git push -u origin main</code>，即可将我们的项目文件上传到关联的线上远程文件中</p><h4 id="3、git-rebase时出现冲突问题"><a href="#3、git-rebase时出现冲突问题" class="headerlink" title="3、git rebase时出现冲突问题"></a><strong>3、git rebase时出现冲突问题</strong></h4><p>如果按上面2中做了，但是出现了以下等等错误</p><blockquote><p>git rebase -i master<br>Auto-merging APP-META/docker-config/Dockerfile_testing<br>CONFLICT (content): Merge conflict in APP-META/docker-config/Dockerfile_testing<br>Auto-merging APP-META/docker-config/Dockerfile_staging<br>CONFLICT (content): Merge conflict in APP-META/docker-config/Dockerfile_staging<br>Auto-merging APP-META/docker-config/Dockerfile_production</p></blockquote><p>说明本地仓库与线上远程仓库存在差异，git rebase起冲突，主要是针对某几个文件的冲突，可以如下操作：</p><p>1.先 git rebase –abort</p><p>2.先 git status 查看一下状态，对有有冲突的文件，先修改一下，修改完之后，</p><p>3.git rebase –continue</p><p>4.git push -f origin main</p><p>如果上述办法实在不行，可以将远程库克隆到本地，在本地将远程库中文件删除，再将本地需要上传的新项目直接push线上远程仓库。</p>]]></content>
     
     
       
@@ -193,19 +193,19 @@
     
     
     
-    <category term="hugo" scheme="https://c200108.github.io/blog/categories/hugo/"/>
+    <category term="hugo" scheme="https://ru6.top/blog/categories/hugo/"/>
     
     
-    <category term="部署" scheme="https://c200108.github.io/blog/tags/%E9%83%A8%E7%BD%B2/"/>
+    <category term="部署" scheme="https://ru6.top/blog/tags/%E9%83%A8%E7%BD%B2/"/>
     
-    <category term="版本控制" scheme="https://c200108.github.io/blog/tags/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6/"/>
+    <category term="版本控制" scheme="https://ru6.top/blog/tags/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6/"/>
     
   </entry>
   
   <entry>
     <title>阿里云ECS搭建AList个人云盘</title>
-    <link href="https://c200108.github.io/blog/2024/02/14/%E9%98%BF%E9%87%8C%E4%BA%91ECS%E6%90%AD%E5%BB%BAAList%E4%B8%AA%E4%BA%BA%E4%BA%91%E7%9B%98/"/>
-    <id>https://c200108.github.io/blog/2024/02/14/%E9%98%BF%E9%87%8C%E4%BA%91ECS%E6%90%AD%E5%BB%BAAList%E4%B8%AA%E4%BA%BA%E4%BA%91%E7%9B%98/</id>
+    <link href="https://ru6.top/blog/2024/02/14/%E9%98%BF%E9%87%8C%E4%BA%91ECS%E6%90%AD%E5%BB%BAAList%E4%B8%AA%E4%BA%BA%E4%BA%91%E7%9B%98/"/>
+    <id>https://ru6.top/blog/2024/02/14/%E9%98%BF%E9%87%8C%E4%BA%91ECS%E6%90%AD%E5%BB%BAAList%E4%B8%AA%E4%BA%BA%E4%BA%91%E7%9B%98/</id>
     <published>2024-02-14T03:43:28.000Z</published>
     <updated>2024-03-03T13:39:11.212Z</updated>
     
@@ -219,19 +219,19 @@
     
     
     
-    <category term="WEB运维" scheme="https://c200108.github.io/blog/categories/WEB%E8%BF%90%E7%BB%B4/"/>
+    <category term="WEB运维" scheme="https://ru6.top/blog/categories/WEB%E8%BF%90%E7%BB%B4/"/>
     
     
-    <category term="云服务器" scheme="https://c200108.github.io/blog/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8/"/>
+    <category term="云服务器" scheme="https://ru6.top/blog/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8/"/>
     
-    <category term="建站" scheme="https://c200108.github.io/blog/tags/%E5%BB%BA%E7%AB%99/"/>
+    <category term="建站" scheme="https://ru6.top/blog/tags/%E5%BB%BA%E7%AB%99/"/>
     
   </entry>
   
   <entry>
     <title>数学概念</title>
-    <link href="https://c200108.github.io/blog/2024/02/05/%E6%95%B0%E5%AD%A6%E6%A6%82%E5%BF%B5/"/>
-    <id>https://c200108.github.io/blog/2024/02/05/%E6%95%B0%E5%AD%A6%E6%A6%82%E5%BF%B5/</id>
+    <link href="https://ru6.top/blog/2024/02/05/%E6%95%B0%E5%AD%A6%E6%A6%82%E5%BF%B5/"/>
+    <id>https://ru6.top/blog/2024/02/05/%E6%95%B0%E5%AD%A6%E6%A6%82%E5%BF%B5/</id>
     <published>2024-02-05T12:00:44.000Z</published>
     <updated>2024-03-03T13:27:42.312Z</updated>
     
@@ -246,19 +246,19 @@
     
     
     
-    <category term="数论" scheme="https://c200108.github.io/blog/categories/%E6%95%B0%E8%AE%BA/"/>
+    <category term="数论" scheme="https://ru6.top/blog/categories/%E6%95%B0%E8%AE%BA/"/>
     
     
-    <category term="基础" scheme="https://c200108.github.io/blog/tags/%E5%9F%BA%E7%A1%80/"/>
+    <category term="基础" scheme="https://ru6.top/blog/tags/%E5%9F%BA%E7%A1%80/"/>
     
-    <category term="笔记" scheme="https://c200108.github.io/blog/tags/%E7%AC%94%E8%AE%B0/"/>
+    <category term="笔记" scheme="https://ru6.top/blog/tags/%E7%AC%94%E8%AE%B0/"/>
     
   </entry>
   
   <entry>
     <title>蓝桥杯学习记录（3）——语言基础</title>
-    <link href="https://c200108.github.io/blog/2024/02/02/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%883%EF%BC%89%E2%80%94%E2%80%94%E8%AF%AD%E8%A8%80%E5%9F%BA%E7%A1%80/"/>
-    <id>https://c200108.github.io/blog/2024/02/02/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%883%EF%BC%89%E2%80%94%E2%80%94%E8%AF%AD%E8%A8%80%E5%9F%BA%E7%A1%80/</id>
+    <link href="https://ru6.top/blog/2024/02/02/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%883%EF%BC%89%E2%80%94%E2%80%94%E8%AF%AD%E8%A8%80%E5%9F%BA%E7%A1%80/"/>
+    <id>https://ru6.top/blog/2024/02/02/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%883%EF%BC%89%E2%80%94%E2%80%94%E8%AF%AD%E8%A8%80%E5%9F%BA%E7%A1%80/</id>
     <published>2024-02-02T11:18:10.000Z</published>
     <updated>2024-03-03T13:40:41.414Z</updated>
     
@@ -272,19 +272,19 @@
     
     
     
-    <category term="竞赛" scheme="https://c200108.github.io/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
+    <category term="竞赛" scheme="https://ru6.top/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
     
     
-    <category term="笔记" scheme="https://c200108.github.io/blog/tags/%E7%AC%94%E8%AE%B0/"/>
+    <category term="笔记" scheme="https://ru6.top/blog/tags/%E7%AC%94%E8%AE%B0/"/>
     
-    <category term="蓝桥杯" scheme="https://c200108.github.io/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
+    <category term="蓝桥杯" scheme="https://ru6.top/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
     
   </entry>
   
   <entry>
     <title>蓝桥杯学习记录（2）——算法简述</title>
-    <link href="https://c200108.github.io/blog/2024/01/23/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%882%EF%BC%89%E2%80%94%E2%80%94%E7%AE%97%E6%B3%95%E7%AE%80%E8%BF%B0/"/>
-    <id>https://c200108.github.io/blog/2024/01/23/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%882%EF%BC%89%E2%80%94%E2%80%94%E7%AE%97%E6%B3%95%E7%AE%80%E8%BF%B0/</id>
+    <link href="https://ru6.top/blog/2024/01/23/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%882%EF%BC%89%E2%80%94%E2%80%94%E7%AE%97%E6%B3%95%E7%AE%80%E8%BF%B0/"/>
+    <id>https://ru6.top/blog/2024/01/23/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%882%EF%BC%89%E2%80%94%E2%80%94%E7%AE%97%E6%B3%95%E7%AE%80%E8%BF%B0/</id>
     <published>2024-01-23T03:36:36.000Z</published>
     <updated>2024-03-03T13:34:27.486Z</updated>
     
@@ -298,19 +298,19 @@
     
     
     
-    <category term="竞赛" scheme="https://c200108.github.io/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
+    <category term="竞赛" scheme="https://ru6.top/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
     
     
-    <category term="笔记" scheme="https://c200108.github.io/blog/tags/%E7%AC%94%E8%AE%B0/"/>
+    <category term="笔记" scheme="https://ru6.top/blog/tags/%E7%AC%94%E8%AE%B0/"/>
     
-    <category term="蓝桥杯" scheme="https://c200108.github.io/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
+    <category term="蓝桥杯" scheme="https://ru6.top/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
     
   </entry>
   
   <entry>
     <title>蓝桥杯学习记录（1）</title>
-    <link href="https://c200108.github.io/blog/2024/01/13/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%881%EF%BC%89/"/>
-    <id>https://c200108.github.io/blog/2024/01/13/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%881%EF%BC%89/</id>
+    <link href="https://ru6.top/blog/2024/01/13/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%881%EF%BC%89/"/>
+    <id>https://ru6.top/blog/2024/01/13/%E8%93%9D%E6%A1%A5%E6%9D%AF%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%881%EF%BC%89/</id>
     <published>2024-01-13T04:46:21.000Z</published>
     <updated>2024-03-03T13:39:49.138Z</updated>
     
@@ -324,19 +324,19 @@
     
     
     
-    <category term="竞赛" scheme="https://c200108.github.io/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
+    <category term="竞赛" scheme="https://ru6.top/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
     
     
-    <category term="笔记" scheme="https://c200108.github.io/blog/tags/%E7%AC%94%E8%AE%B0/"/>
+    <category term="笔记" scheme="https://ru6.top/blog/tags/%E7%AC%94%E8%AE%B0/"/>
     
-    <category term="蓝桥杯" scheme="https://c200108.github.io/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
+    <category term="蓝桥杯" scheme="https://ru6.top/blog/tags/%E8%93%9D%E6%A1%A5%E6%9D%AF/"/>
     
   </entry>
   
   <entry>
     <title>小巧的内存清理软件——MemReduct</title>
-    <link href="https://c200108.github.io/blog/2023/12/25/%E5%B0%8F%E5%B7%A7%E7%9A%84%E5%86%85%E5%AD%98%E6%B8%85%E7%90%86%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94MemReduct/"/>
-    <id>https://c200108.github.io/blog/2023/12/25/%E5%B0%8F%E5%B7%A7%E7%9A%84%E5%86%85%E5%AD%98%E6%B8%85%E7%90%86%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94MemReduct/</id>
+    <link href="https://ru6.top/blog/2023/12/25/%E5%B0%8F%E5%B7%A7%E7%9A%84%E5%86%85%E5%AD%98%E6%B8%85%E7%90%86%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94MemReduct/"/>
+    <id>https://ru6.top/blog/2023/12/25/%E5%B0%8F%E5%B7%A7%E7%9A%84%E5%86%85%E5%AD%98%E6%B8%85%E7%90%86%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94MemReduct/</id>
     <published>2023-12-25T08:03:08.000Z</published>
     <updated>2024-03-03T13:26:59.144Z</updated>
     
@@ -351,19 +351,19 @@
     
     
     
-    <category term="工具" scheme="https://c200108.github.io/blog/categories/%E5%B7%A5%E5%85%B7/"/>
+    <category term="工具" scheme="https://ru6.top/blog/categories/%E5%B7%A5%E5%85%B7/"/>
     
     
-    <category term="电脑清理" scheme="https://c200108.github.io/blog/tags/%E7%94%B5%E8%84%91%E6%B8%85%E7%90%86/"/>
+    <category term="电脑清理" scheme="https://ru6.top/blog/tags/%E7%94%B5%E8%84%91%E6%B8%85%E7%90%86/"/>
     
-    <category term="内存" scheme="https://c200108.github.io/blog/tags/%E5%86%85%E5%AD%98/"/>
+    <category term="内存" scheme="https://ru6.top/blog/tags/%E5%86%85%E5%AD%98/"/>
     
   </entry>
   
   <entry>
     <title>温度监控软件——CoreTemp</title>
-    <link href="https://c200108.github.io/blog/2023/12/22/%E6%B8%A9%E5%BA%A6%E7%9B%91%E6%8E%A7%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94CoreTemp/"/>
-    <id>https://c200108.github.io/blog/2023/12/22/%E6%B8%A9%E5%BA%A6%E7%9B%91%E6%8E%A7%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94CoreTemp/</id>
+    <link href="https://ru6.top/blog/2023/12/22/%E6%B8%A9%E5%BA%A6%E7%9B%91%E6%8E%A7%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94CoreTemp/"/>
+    <id>https://ru6.top/blog/2023/12/22/%E6%B8%A9%E5%BA%A6%E7%9B%91%E6%8E%A7%E8%BD%AF%E4%BB%B6%E2%80%94%E2%80%94CoreTemp/</id>
     <published>2023-12-22T04:57:44.000Z</published>
     <updated>2024-03-03T13:27:17.466Z</updated>
     
@@ -377,19 +377,19 @@
     
     
     
-    <category term="工具" scheme="https://c200108.github.io/blog/categories/%E5%B7%A5%E5%85%B7/"/>
+    <category term="工具" scheme="https://ru6.top/blog/categories/%E5%B7%A5%E5%85%B7/"/>
     
     
-    <category term="温度检测" scheme="https://c200108.github.io/blog/tags/%E6%B8%A9%E5%BA%A6%E6%A3%80%E6%B5%8B/"/>
+    <category term="温度检测" scheme="https://ru6.top/blog/tags/%E6%B8%A9%E5%BA%A6%E6%A3%80%E6%B5%8B/"/>
     
-    <category term="实用" scheme="https://c200108.github.io/blog/tags/%E5%AE%9E%E7%94%A8/"/>
+    <category term="实用" scheme="https://ru6.top/blog/tags/%E5%AE%9E%E7%94%A8/"/>
     
   </entry>
   
   <entry>
     <title>第二十届华为杯数学建模竞赛E题思路、实现过程与最终论文</title>
-    <link href="https://c200108.github.io/blog/2023/12/14/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%B1%8A%E5%8D%8E%E4%B8%BA%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BE%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E5%AE%9E%E7%8E%B0%E8%BF%87%E7%A8%8B%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/"/>
-    <id>https://c200108.github.io/blog/2023/12/14/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%B1%8A%E5%8D%8E%E4%B8%BA%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BE%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E5%AE%9E%E7%8E%B0%E8%BF%87%E7%A8%8B%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/</id>
+    <link href="https://ru6.top/blog/2023/12/14/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%B1%8A%E5%8D%8E%E4%B8%BA%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BE%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E5%AE%9E%E7%8E%B0%E8%BF%87%E7%A8%8B%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/"/>
+    <id>https://ru6.top/blog/2023/12/14/%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%B1%8A%E5%8D%8E%E4%B8%BA%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BE%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E5%AE%9E%E7%8E%B0%E8%BF%87%E7%A8%8B%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/</id>
     <published>2023-12-14T12:32:30.000Z</published>
     <updated>2024-03-03T13:37:06.027Z</updated>
     
@@ -404,21 +404,21 @@
     
     
     
-    <category term="竞赛" scheme="https://c200108.github.io/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
+    <category term="竞赛" scheme="https://ru6.top/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
     
     
-    <category term="数学建模" scheme="https://c200108.github.io/blog/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/"/>
+    <category term="医学数据" scheme="https://ru6.top/blog/tags/%E5%8C%BB%E5%AD%A6%E6%95%B0%E6%8D%AE/"/>
     
-    <category term="医学数据" scheme="https://c200108.github.io/blog/tags/%E5%8C%BB%E5%AD%A6%E6%95%B0%E6%8D%AE/"/>
+    <category term="数学建模" scheme="https://ru6.top/blog/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/"/>
     
-    <category term="华为杯" scheme="https://c200108.github.io/blog/tags/%E5%8D%8E%E4%B8%BA%E6%9D%AF/"/>
+    <category term="华为杯" scheme="https://ru6.top/blog/tags/%E5%8D%8E%E4%B8%BA%E6%9D%AF/"/>
     
   </entry>
   
   <entry>
     <title>统计学习方法记录（一）：概述</title>
-    <link href="https://c200108.github.io/blog/2023/10/10/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95%E8%AE%B0%E5%BD%95%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E6%A6%82%E8%BF%B0/"/>
-    <id>https://c200108.github.io/blog/2023/10/10/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95%E8%AE%B0%E5%BD%95%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E6%A6%82%E8%BF%B0/</id>
+    <link href="https://ru6.top/blog/2023/10/10/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95%E8%AE%B0%E5%BD%95%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E6%A6%82%E8%BF%B0/"/>
+    <id>https://ru6.top/blog/2023/10/10/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95%E8%AE%B0%E5%BD%95%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E6%A6%82%E8%BF%B0/</id>
     <published>2023-10-10T09:18:33.000Z</published>
     <updated>2024-03-03T13:27:28.566Z</updated>
     
@@ -433,19 +433,19 @@
     
     
     
-    <category term="统计学习方法" scheme="https://c200108.github.io/blog/categories/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/"/>
+    <category term="统计学习方法" scheme="https://ru6.top/blog/categories/%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/"/>
     
     
-    <category term="基础知识" scheme="https://c200108.github.io/blog/tags/%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/"/>
+    <category term="基础知识" scheme="https://ru6.top/blog/tags/%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/"/>
     
-    <category term="李航" scheme="https://c200108.github.io/blog/tags/%E6%9D%8E%E8%88%AA/"/>
+    <category term="李航" scheme="https://ru6.top/blog/tags/%E6%9D%8E%E8%88%AA/"/>
     
   </entry>
   
   <entry>
     <title>第四届华数杯数学建模竞赛C题思路、过程实现与最终论文</title>
-    <link href="https://c200108.github.io/blog/2023/08/20/%E7%AC%AC%E5%9B%9B%E5%B1%8A%E5%8D%8E%E6%95%B0%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BC%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E8%BF%87%E7%A8%8B%E5%AE%9E%E7%8E%B0%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/"/>
-    <id>https://c200108.github.io/blog/2023/08/20/%E7%AC%AC%E5%9B%9B%E5%B1%8A%E5%8D%8E%E6%95%B0%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BC%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E8%BF%87%E7%A8%8B%E5%AE%9E%E7%8E%B0%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/</id>
+    <link href="https://ru6.top/blog/2023/08/20/%E7%AC%AC%E5%9B%9B%E5%B1%8A%E5%8D%8E%E6%95%B0%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BC%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E8%BF%87%E7%A8%8B%E5%AE%9E%E7%8E%B0%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/"/>
+    <id>https://ru6.top/blog/2023/08/20/%E7%AC%AC%E5%9B%9B%E5%B1%8A%E5%8D%8E%E6%95%B0%E6%9D%AF%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9BC%E9%A2%98%E6%80%9D%E8%B7%AF%E3%80%81%E8%BF%87%E7%A8%8B%E5%AE%9E%E7%8E%B0%E4%B8%8E%E6%9C%80%E7%BB%88%E8%AE%BA%E6%96%87/</id>
     <published>2023-08-20T06:27:09.000Z</published>
     <updated>2024-03-03T13:36:34.797Z</updated>
     
@@ -459,21 +459,21 @@
     
     
     
-    <category term="竞赛" scheme="https://c200108.github.io/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
+    <category term="竞赛" scheme="https://ru6.top/blog/categories/%E7%AB%9E%E8%B5%9B/"/>
     
     
-    <category term="数学建模" scheme="https://c200108.github.io/blog/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/"/>
+    <category term="数学建模" scheme="https://ru6.top/blog/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/"/>
     
-    <category term="社科" scheme="https://c200108.github.io/blog/tags/%E7%A4%BE%E7%A7%91/"/>
+    <category term="社科" scheme="https://ru6.top/blog/tags/%E7%A4%BE%E7%A7%91/"/>
     
-    <category term="华数杯" scheme="https://c200108.github.io/blog/tags/%E5%8D%8E%E6%95%B0%E6%9D%AF/"/>
+    <category term="华数杯" scheme="https://ru6.top/blog/tags/%E5%8D%8E%E6%95%B0%E6%9D%AF/"/>
     
   </entry>
   
   <entry>
     <title>SSL证书申请与更换</title>
-    <link href="https://c200108.github.io/blog/2023/07/05/SSL%E8%AF%81%E4%B9%A6%E7%94%B3%E8%AF%B7%E4%B8%8E%E6%9B%B4%E6%8D%A2/"/>
-    <id>https://c200108.github.io/blog/2023/07/05/SSL%E8%AF%81%E4%B9%A6%E7%94%B3%E8%AF%B7%E4%B8%8E%E6%9B%B4%E6%8D%A2/</id>
+    <link href="https://ru6.top/blog/2023/07/05/SSL%E8%AF%81%E4%B9%A6%E7%94%B3%E8%AF%B7%E4%B8%8E%E6%9B%B4%E6%8D%A2/"/>
+    <id>https://ru6.top/blog/2023/07/05/SSL%E8%AF%81%E4%B9%A6%E7%94%B3%E8%AF%B7%E4%B8%8E%E6%9B%B4%E6%8D%A2/</id>
     <published>2023-07-05T14:23:07.000Z</published>
     <updated>2024-03-03T13:14:46.578Z</updated>
     
@@ -488,21 +488,21 @@
     
     
     
-    <category term="WEB运维" scheme="https://c200108.github.io/blog/categories/WEB%E8%BF%90%E7%BB%B4/"/>
+    <category term="WEB运维" scheme="https://ru6.top/blog/categories/WEB%E8%BF%90%E7%BB%B4/"/>
     
     
-    <category term="HTTPS" scheme="https://c200108.github.io/blog/tags/HTTPS/"/>
+    <category term="HTTPS" scheme="https://ru6.top/blog/tags/HTTPS/"/>
     
-    <category term="SSL证书" scheme="https://c200108.github.io/blog/tags/SSL%E8%AF%81%E4%B9%A6/"/>
+    <category term="SSL证书" scheme="https://ru6.top/blog/tags/SSL%E8%AF%81%E4%B9%A6/"/>
     
-    <category term="云服务器" scheme="https://c200108.github.io/blog/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8/"/>
+    <category term="云服务器" scheme="https://ru6.top/blog/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8/"/>
     
   </entry>
   
   <entry>
     <title>hexo博客迁移</title>
-    <link href="https://c200108.github.io/blog/2023/06/21/hexo%E5%8D%9A%E5%AE%A2%E8%BF%81%E7%A7%BB/"/>
-    <id>https://c200108.github.io/blog/2023/06/21/hexo%E5%8D%9A%E5%AE%A2%E8%BF%81%E7%A7%BB/</id>
+    <link href="https://ru6.top/blog/2023/06/21/hexo%E5%8D%9A%E5%AE%A2%E8%BF%81%E7%A7%BB/"/>
+    <id>https://ru6.top/blog/2023/06/21/hexo%E5%8D%9A%E5%AE%A2%E8%BF%81%E7%A7%BB/</id>
     <published>2023-06-21T03:10:10.000Z</published>
     <updated>2024-03-03T13:24:57.146Z</updated>
     
@@ -520,17 +520,17 @@
     
     
     
-    <category term="hexo" scheme="https://c200108.github.io/blog/categories/hexo/"/>
+    <category term="hexo" scheme="https://ru6.top/blog/categories/hexo/"/>
     
     
-    <category term="博客迁移" scheme="https://c200108.github.io/blog/tags/%E5%8D%9A%E5%AE%A2%E8%BF%81%E7%A7%BB/"/>
+    <category term="博客迁移" scheme="https://ru6.top/blog/tags/%E5%8D%9A%E5%AE%A2%E8%BF%81%E7%A7%BB/"/>
     
   </entry>
   
   <entry>
     <title>nrm模块错误：ERR_Require_ESM</title>
-    <link href="https://c200108.github.io/blog/2023/06/18/nrm%E6%A8%A1%E5%9D%97%E9%94%99%E8%AF%AF%EF%BC%9AERR-Require-ESM/"/>
-    <id>https://c200108.github.io/blog/2023/06/18/nrm%E6%A8%A1%E5%9D%97%E9%94%99%E8%AF%AF%EF%BC%9AERR-Require-ESM/</id>
+    <link href="https://ru6.top/blog/2023/06/18/nrm%E6%A8%A1%E5%9D%97%E9%94%99%E8%AF%AF%EF%BC%9AERR-Require-ESM/"/>
+    <id>https://ru6.top/blog/2023/06/18/nrm%E6%A8%A1%E5%9D%97%E9%94%99%E8%AF%AF%EF%BC%9AERR-Require-ESM/</id>
     <published>2023-06-18T08:25:09.000Z</published>
     <updated>2024-03-03T13:04:04.090Z</updated>
     
@@ -547,12 +547,12 @@
     
     
     
-    <category term="问题解决" scheme="https://c200108.github.io/blog/categories/%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3/"/>
+    <category term="问题解决" scheme="https://ru6.top/blog/categories/%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3/"/>
     
     
-    <category term="nodejs" scheme="https://c200108.github.io/blog/tags/nodejs/"/>
+    <category term="nodejs" scheme="https://ru6.top/blog/tags/nodejs/"/>
     
-    <category term="ERR解决" scheme="https://c200108.github.io/blog/tags/ERR%E8%A7%A3%E5%86%B3/"/>
+    <category term="ERR解决" scheme="https://ru6.top/blog/tags/ERR%E8%A7%A3%E5%86%B3/"/>
     
   </entry>
   
